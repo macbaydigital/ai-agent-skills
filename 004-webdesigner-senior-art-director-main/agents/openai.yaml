@@ -1,0 +1,14 @@
+interface:
+  display_name: 004 Webdesigner & Senior Art Director MAIN
+  short_description: Webdesign, visuelle Identitäten und Design-Systeme
+  default_prompt: Nutze $004-webdesigner-senior-art-director-main für eine Designrichtung
+    zum Redesign meiner Website.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
