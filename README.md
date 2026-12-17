@@ -6,6 +6,7 @@ Collection of reusable, platform-independent agent skills maintained by Macbay D
 
 | ID | Skill | Purpose |
 | --- | --- | --- |
+| 001 | [WordPress Ability Routing](001-wordpress-ability-routing/SKILL.md) | Provider selection, overlap management and safe WordPress AI workflows |
 | 004 | [Webdesigner & Senior Art Director MAIN](004-webdesigner-senior-art-director-main/SKILL.md) | Branding, UX, web design, responsive layouts and design systems |
 
 ## Repository convention
@@ -25,7 +26,7 @@ In ChatGPT or another agent with authorized GitHub access, specify the repositor
 
 Example: "Use skill 004 from macbaydigital/ai-agent-skills for the design review."
 
-For WordPress projects, combine the relevant design skill with the applicable WordPress implementation and relaunch SOPs. The design skill defines design intent; project requirements and technical SOPs define the permitted implementation workflow.
+For WordPress projects, load skill 001 before selecting or configuring WordPress abilities. Also combine the relevant design skill with the applicable WordPress implementation and relaunch SOPs. The design skill defines design intent; project requirements and technical SOPs define the permitted implementation workflow.
 
 ## Privacy
 
